@@ -43,7 +43,7 @@ python app.py
 
 ### Launch (Standalone EXE)
 
-Download `InterviewSimulator.exe` from [Releases](https://github.com/YOUR_USERNAME/interview-agent/releases) and double-click to run. No Python or pip required.
+Download `InterviewSimulator.exe` from [Releases](https://github.com/Hoshinodream/interview-agent/releases/tag/v1.0) and double-click to run. No Python or pip required.
 
 To build the EXE yourself:
 ```bash
