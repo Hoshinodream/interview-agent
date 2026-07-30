@@ -1,0 +1,10 @@
+config.json
+prepared/
+history/
+dist/
+build/
+uninstall.bat
+__pycache__/
+*.pyc
+*.spec
+*.exe
