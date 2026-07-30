@@ -1,0 +1,8 @@
+customtkinter
+ddgs
+beautifulsoup4
+requests
+openai
+python-dotenv
+Pillow
+packaging
